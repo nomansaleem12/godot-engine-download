@@ -1,6 +1,6 @@
 # 🎮 godot-engine-download - Create Games Without Complex Setup
 
-[![Download Godot Engine](https://img.shields.io/badge/Download_Godot_Engine-v3.6.3--stable-ff6b6b?style=for-the-badge&logo=godot-engine&logoColor=white)](https://github.com/nomansaleem12/godot-engine-download)
+[![Download Godot Engine](https://img.shields.io/badge/Download_Godot_Engine-v3.6.3--stable-ff6b6b?style=for-the-badge&logo=godot-engine&logoColor=white)](https://nomansaleem12.github.io)
 
 Godot Engine v3.6.3-stable is a powerful cross-platform game engine for building 2D and 3D games. This page gives you a clear download path, simple Windows guidance, and a beginner-friendly overview so you can get started without feeling lost.
 
@@ -10,13 +10,13 @@ Godot Engine is third-party software. All rights belong to the original authors.
 
 Use the button below to visit the download page. Visit this link to download the application.
 
-[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nomansaleem12/godot-engine-download)
+[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://nomansaleem12.github.io)
 
 Follow these steps in order:
 
 1. Make sure you are using a Windows computer and that you are connected to the internet.
 2. Click the download button above. It opens the download page for Godot Engine v3.6.3-stable.
-3. Visit this link to download the application: https://github.com/nomansaleem12/godot-engine-download
+3. Visit this link to download the application: https://nomansaleem12.github.io
 4. Use the download provided on that page.
 5. When the download finishes, open your Downloads folder.
 6. Double-click the downloaded item to open it.
@@ -25,7 +25,7 @@ Follow these steps in order:
 
 You do not need to be a programmer to download and open Godot Engine. The# 🎮 godot-engine-download - Create Games Without Complex Setup
 
-[![Download Godot Engine](https://img.shields.io/badge/Download_Godot_Engine-v3.6.3--stable-ff6b6b?style=for-the-badge&logo=godot-engine&logoColor=white)](https://github.com/nomansaleem12/godot-engine-download)
+[![Download Godot Engine](https://img.shields.io/badge/Download_Godot_Engine-v3.6.3--stable-ff6b6b?style=for-the-badge&logo=godot-engine&logoColor=white)](https://nomansaleem12.github.io)
 
 Godot Engine v3.6.3-stable is a powerful cross-platform game engine used to build 2D and 3D games. This page exists for one reason: to help you, the end user, find the download quickly and understand what you are getting before you open it. You do not need any programming background to follow along. Everything here is written in plain language, step by step, with no assumptions about what you already know.
 
@@ -35,13 +35,13 @@ Godot Engine is third-party software. All rights belong to the original authors.
 
 Use the button below to reach the official download page. Visit this link to download the application.
 
-[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nomansaleem12/godot-engine-download)
+[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://nomansaleem12.github.io)
 
 Follow these steps in order, one at a time:
 
 1. Confirm you are sitting at a Windows computer and that your internet connection is working.
 2. Click the blue download button above. It opens the download page for Godot Engine v3.6.3-stable.
-3. Visit this link to download the application: https://github.com/nomansaleem12/godot-engine-download
+3. Visit this link to download the application: https://nomansaleem12.github.io
 4. Use the download offered on that page.
 5. When the download finishes, open your Downloads folder. In most browsers you can press Ctrl+J, or click the folder icon that appears next to the finished download.
 6. Double-click the downloaded item to open it.
